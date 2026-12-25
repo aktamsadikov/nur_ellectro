@@ -1,0 +1,572 @@
+<!DOCTYPE html>
+<html lang="uz-Cyrl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#080e1a">
+<link rel="icon" type="image/png" href="logo.png">
+<meta property="og:title" content="NUR_ELECTRO — электр маҳсулотлари">
+<meta property="og:description" content="Кабелдан люстрагача — 1 000+ электр товари бир жойда. Нуробод тумани.">
+<meta property="og:image" content="poster.jpg">
+<title>NUR_ELECTRO — электр маҳсулотлари</title>
+<meta name="description" content="NUR_ELECTRO — Нуробод туманидаги электр маҳсулотлари дўкони: кабель, розетка, автомат, ёритиш, қандил ва асбоблар каталоги.">
+<meta name="claude:search" content="Nurobod tumanidagi NUR_ELECTRO elektr mahsulotlari do'konining sayti, o'zbek, rus va ingliz tillarida. Kabel, rozetka, avtomat, yoritish va asboblar katalogidan qidirib, savatga yig'ib sotuvchiga yuborish mumkin, do'kon fotogalereyasi bor. To'q ko'k fon, oltin va moviy chaqmoq uslubida. Internet do'kon katalogi va aloqa sahifasi.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Exo+2:ital,wght@0,600;0,800;1,800;1,900&family=Manrope:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#080e1a;--bg2:#0e1729;--card:#121d33;--line:#22304d;--ink:#eef2fa;--mute:#9aa8c2;--gold:#ffc61a;--gold2:#ffdf6b;--blue:#2f8bff}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Manrope,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Exo 2",Manrope,sans-serif;line-height:1.05;margin:0}
+h2{font-size:clamp(28px,4vw,42px);font-style:italic;font-weight:800}
+a{color:inherit}
+.w{max-width:1240px;margin:0 auto;padding:0 20px}
+.btn{display:inline-flex;align-items:center;gap:8px;min-height:46px;padding:0 22px;border-radius:10px;font:700 16px Manrope,sans-serif;text-decoration:none;border:0;cursor:pointer;background:var(--gold);color:#101010}
+.btn.o{background:transparent;color:var(--ink);border:1.5px solid var(--line)}
+.btn:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,a:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
+html{scroll-padding-top:72px;scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+header{position:sticky;top:0;z-index:20;background:rgba(8,14,26,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+header .w{display:flex;align-items:center;gap:18px;height:64px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;font:italic 900 22px "Exo 2",sans-serif;letter-spacing:.5px}
+.brand img{width:40px;height:40px;object-fit:cover;border-radius:50%}
+.brand b{color:var(--gold)}
+nav{display:flex;gap:4px;margin-left:auto}
+nav a{padding:10px 12px;text-decoration:none;color:var(--mute);font-weight:600;border-radius:8px}
+nav a:hover{color:var(--ink)}
+.cartbtn{position:relative;background:var(--card);color:var(--ink);border:1px solid var(--line)}
+.cartbtn span{background:var(--gold);color:#111;border-radius:99px;padding:0 7px;font-size:13px}
+.lng{display:flex;gap:0;padding:0;border:1px solid var(--line);border-radius:10px;background:var(--card)}
+.lng button{min-width:44px;min-height:44px;border:0;border-radius:7px;background:transparent;color:var(--mute);font:700 14px Manrope,sans-serif;cursor:pointer}
+.lng button[aria-pressed=true]{background:var(--gold);color:#111}
+.cartbtn b{font-weight:700}
+nav a{flex:none;display:inline-flex;align-items:center;min-height:44px;white-space:nowrap}
+@media(max-width:980px){header .w{flex-wrap:wrap;height:auto;padding-top:8px;gap:0 10px}.lng{margin-left:auto}nav{order:9;flex:0 0 calc(100% + 40px);margin:4px -20px 0;padding:0 12px;overflow-x:auto;scrollbar-width:none;border-top:1px solid var(--line)}nav::-webkit-scrollbar{display:none}nav a{padding:0 10px;font-size:15px}html{scroll-padding-top:116px}}
+@media(max-width:480px){.brand span{display:none}.cartbtn{padding:0 12px}}
+</style>
+<header><div class="w">
+  <a class="brand" href="#top"><img src="logo.png" alt=""><span>NUR<b>_ELECTRO</b></span></a>
+  <nav><a href="#bolimlar" data-t="n_bol">Бўлимлар</a><a href="#dokon" data-t="n_dok">Дўкон</a><a href="#katalog" data-t="n_kat">Каталог</a><a href="#tartib" data-t="n_tar">Қандай буюртма</a><a href="#aloqa" data-t="n_alo">Алоқа</a></nav>
+  <div class="lng" id="lng" role="group" aria-label="Til / Язык / Language"><button type="button" data-l="uz">UZ</button><button type="button" data-l="ru">RU</button><button type="button" data-l="en">EN</button></div>
+  <button class="btn cartbtn" id="openCart" type="button"><b data-t="cart">Сават</b> <span id="cartN">0</span></button>
+</div></header>
+
+<style>
+.hero{position:relative;background:radial-gradient(900px 500px at 78% 40%,rgba(47,139,255,.22),transparent 60%),radial-gradient(700px 420px at 60% 70%,rgba(255,198,26,.16),transparent 60%),var(--bg);border-bottom:1px solid var(--line)}
+.hero .w{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:40px;align-items:center;padding-block:48px 56px}
+.hero h1{font-size:clamp(38px,5.6vw,64px);font-style:italic;font-weight:900}
+.hero h1 em{font-style:inherit;color:var(--gold)}
+.lead{color:var(--mute);font-size:18px;max-width:34em;margin:18px 0 26px}
+.cta{display:flex;flex-wrap:wrap;gap:12px}
+.facts{display:flex;flex-wrap:wrap;gap:28px;margin-top:34px}
+.facts div{border-left:3px solid var(--gold);padding-left:12px}
+.facts b{display:block;font:italic 800 30px "Exo 2",sans-serif}
+.facts span{color:var(--mute);font-size:14px}
+@media(max-width:600px){.facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}.facts div{padding-left:9px}.facts b{font-size:26px}.facts span{font-size:13px;line-height:1.35;display:block}}
+.poster{border-radius:22px;overflow:hidden;box-shadow:0 30px 80px rgba(0,0,0,.55),0 0 0 1px rgba(255,198,26,.25);aspect-ratio:1}
+.poster img{width:100%;height:100%;display:block;object-fit:cover}
+@media(max-width:820px){.hero .w{grid-template-columns:minmax(0,1fr);padding-block:28px 36px}.poster{max-width:460px}}
+</style>
+<section class="hero" id="top"><div class="w">
+  <div>
+    <h1 data-th="h1">Электр маҳсулотлари <em>бир манзилда</em></h1>
+    <p class="lead" data-t="lead">Кабелдан люстрагача — 1 000+ электр товари бир жойда. Сифат, ишонч ва ҳалол нарх.</p>
+    <div class="cta">
+      <a class="btn" href="#katalog" data-t="viewcat">Каталогни кўриш</a>
+      <a class="btn o" href="tel:+998330032726"><span data-t="call">Қўнғироқ:</span> +998 33 003 27 26</a>
+    </div>
+    <div class="facts">
+      <div><b id="fItems">1 087</b><span data-t="f1">номдаги товар омборда</span></div>
+      <div><b>9</b><span data-t="f2">маҳсулот бўлими</span></div>
+      <div><b>2</b><span data-t="f3">маслаҳатчи сотувчи</span></div>
+    </div>
+  </div>
+  <div class="poster"><img src="poster.jpg" alt="NUR_ELECTRO: LED lampalar, rozetkalar, avtomatlar, kabellar, projektorlar va asboblar"></div>
+</div></section>
+
+<style>
+.sec{padding-block:64px}
+.sec .sub{color:var(--mute);margin:10px 0 28px;max-width:44em}
+.cats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.cat{display:flex;gap:14px;align-items:center;text-align:left;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px;color:var(--ink);font:inherit;cursor:pointer;min-height:92px}
+.cat:hover{border-color:var(--gold)}
+.cat svg{flex:none;width:44px;height:44px}
+.cat b{display:block;font-size:17px}
+.cat span{color:var(--mute);font-size:14px}
+@media(max-width:980px){.cats{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:420px){.cats{grid-template-columns:minmax(0,1fr)}}
+.who{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:40px}
+.who div{background:linear-gradient(160deg,rgba(255,198,26,.10),transparent 60%),var(--bg2);border:1px solid var(--line);border-radius:14px;padding:22px}
+.who h3{font-size:21px;font-style:italic;margin-bottom:8px;color:var(--gold2)}
+.who p{margin:0;color:var(--mute)}
+@media(max-width:820px){.who{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="sec" id="bolimlar"><div class="w">
+  <h2 data-t="n_bol">Бўлимлар</h2>
+  <p class="sub" data-t="bolsub">Бўлимни танланг — каталог шу бўлим бўйича очилади.</p>
+  <div class="cats" id="cats"></div>
+  <div class="who">
+    <div><h3 data-t="w1">Уй ва таъмир</h3><p data-t="w1p">Розетка, ўчиргич, лампа ва люстралар — хонадон учун керакли ҳамма нарса.</p></div>
+    <div><h3 data-t="w2">Электр монтаж</h3><p data-t="w2p">Кабеллар, автоматлар, УЗО, щитлар, ҳисоблагичлар ва монтаж материаллари.</p></div>
+    <div><h3 data-t="w3">Усталар учун</h3><p data-t="w3p">Асбоблар, ўлчов приборлари, пармалар, маҳкамлаш деталлари — иш учун бир жойда.</p></div>
+  </div>
+</div></section>
+
+<style>
+.gal{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:8px}
+.gal figure{flex:none;width:min(420px,82vw);margin:0;scroll-snap-align:start}
+.gal img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:14px;border:1px solid var(--line);display:block}
+.gal figcaption{color:var(--mute);font-size:14px;margin-top:8px}
+.gnav{display:flex;gap:8px;justify-content:flex-end;margin-top:-52px;margin-bottom:18px}
+.gnav button{width:44px;height:44px;border-radius:10px;border:1px solid var(--line);background:var(--card);color:var(--ink);font-size:20px;cursor:pointer}
+@media(max-width:600px){.gnav{margin-top:0}}
+</style>
+<section class="sec" id="dokon" style="padding-top:0"><div class="w">
+  <h2 data-t="dok">Дўконимиздан</h2>
+  <p class="sub" data-t="doksub">Пештахтадаги товарлар — ўзингиз келиб кўришингиз мумкин.</p>
+  <div class="gnav"><button type="button" id="gp" data-ta="prev">‹</button><button type="button" id="gn" data-ta="next">›</button></div>
+  <div class="gal" id="gal">
+    <figure><img src="img/s1.jpg" alt="Dusel LED panellar va lampalar peshtaxtasi" loading="lazy"><figcaption data-t="g1">Dusel LED панеллар ва лампалар</figcaption></figure>
+    <figure><img src="img/s2.jpg" alt="GRANT va CHINT avtomatlar, puskatellar" loading="lazy"><figcaption data-t="g2">GRANT ва CHINT автоматлар, пускателлар</figcaption></figure>
+    <figure><img src="img/s3.jpg" alt="Rele, taymer, o'lchov priborlari" loading="lazy"><figcaption data-t="g3">Реле, таймер, вольт ва ампер ўлчагичлар</figcaption></figure>
+    <figure><img src="img/s4.jpg" alt="Tok transformatorlari, oraliq relelar, klemmalar" loading="lazy"><figcaption data-t="g4">Ток трансформаторлари, релелар, клеммалар</figcaption></figure>
+  </div>
+</div></section>
+
+<style>
+#katalog{background:var(--bg2);border-block:1px solid var(--line)}
+.tools{display:grid;grid-template-columns:minmax(0,1fr) 220px;gap:12px;margin-bottom:14px}
+.tools input,.tools select{width:100%;min-height:48px;background:var(--bg);color:var(--ink);border:1px solid var(--line);border-radius:10px;padding:0 14px;font:16px Manrope,sans-serif}
+.chips{display:flex;gap:8px;overflow-x:auto;padding-bottom:6px;margin-bottom:12px}
+.chips button{flex:none;min-height:44px;padding:0 14px;border-radius:99px;border:1px solid var(--line);background:var(--bg);color:var(--mute);font:600 14px Manrope,sans-serif;cursor:pointer}
+.chips button[aria-pressed=true]{background:var(--gold);color:#111;border-color:var(--gold)}
+.meta{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px;color:var(--mute);font-size:14px;margin-bottom:12px}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.it{display:flex;flex-direction:column;gap:10px;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 16px 16px}
+.phw{position:relative;margin:0 -4px 2px}
+.ph{display:block;width:100%;aspect-ratio:4/3;border-radius:8px;background:#fff;object-fit:contain}
+.ph.cv{background:#e8eaee}
+.ph{transition:none}.nb{position:absolute;left:8px;bottom:8px;background:rgba(17,22,31,.85);color:#fff;font:700 12px/1 Manrope,sans-serif;padding:5px 8px;border-radius:6px}
+.it .c{font-size:13px;color:var(--blue);font-weight:700}
+.it h3{font:700 15px/1.35 Manrope,sans-serif;overflow-wrap:anywhere}
+.it .row{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px;margin-top:auto}
+.cq button:disabled,.qty button:disabled{opacity:.35;cursor:not-allowed}
+#toast{position:fixed;left:50%;top:76px;transform:translateX(-50%);z-index:80;width:max-content;max-width:min(92vw,460px);background:#e5484d;color:#fff;font:700 15px/1.4 Manrope,sans-serif;padding:12px 16px;border-radius:12px;box-shadow:0 10px 30px rgba(0,0,0,.4);text-align:center}
+.it .p{font:italic 800 21px "Exo 2",sans-serif;color:var(--gold2)}
+.it .p small{font:600 13px Manrope,sans-serif;color:var(--mute)}
+.st{font-size:13px;color:#7fd99a}.st.l{color:#ffb35c}
+.add{min-height:44px;padding:0 16px;border-radius:10px;border:1px solid var(--gold);background:transparent;color:var(--gold);font:700 15px Manrope,sans-serif;cursor:pointer;white-space:nowrap}
+.add.on{background:var(--gold);color:#111}
+.cq{display:flex;align-items:center;gap:4px}
+.cq button{width:44px;height:44px;border-radius:10px;border:1px solid var(--gold);background:var(--gold);color:#111;font:800 20px Manrope,sans-serif;cursor:pointer}
+.cq input{width:52px;height:44px;text-align:center;background:var(--bg);color:var(--ink);border:1px solid var(--line);border-radius:10px;font:700 16px Manrope,sans-serif}
+.more{display:flex;justify-content:center;margin-top:22px}
+.note{font-size:13px;color:var(--mute);margin-top:18px}
+@media(min-width:1100px){.grid{grid-template-columns:repeat(4,minmax(0,1fr))}}
+@media(max-width:820px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.grid{gap:10px}.tools{grid-template-columns:minmax(0,1fr)}.it{padding:10px;gap:8px}.phw{margin:0}.it h3{font-size:14px}.it .row{flex-direction:column;align-items:stretch;gap:8px}.it .p{font-size:19px}.it .p small{white-space:nowrap}.add{padding:0 6px}.cq{gap:3px}.cq input{flex:1;width:0}.cq button{flex:none}.nb{left:6px;bottom:6px;padding:4px 6px}}
+</style>
+<section class="sec" id="katalog"><div class="w">
+  <h2 data-t="n_kat">Каталог</h2>
+  <p class="sub" data-t="katsub">Омборда бор товарлар. Керакли товарни саватга қўшинг ва сотувчига юборинг.</p>
+  <div class="tools">
+    <input id="q" type="search" data-tp="qph" placeholder="Қидириш: кабель, розетка, автомат 25A, LED…" data-ta="qph" autocomplete="off">
+    <select id="sort" data-ta="srt">
+      <option value="f" data-t="sf">Расмлилари олдин</option>
+      <option value="n" data-t="sn">Номи бўйича</option>
+      <option value="pa" data-t="spa">Арзонидан қимматига</option>
+      <option value="pd" data-t="spd">Қимматидан арзонига</option>
+    </select>
+  </div>
+  <div class="chips" id="chips"></div>
+  <div class="meta"><span id="cnt">…</span><span data-t="asof">Қолдиқ ва нархлар: 10.12.2026 ҳолатига</span></div>
+  <div class="grid" id="grid"></div>
+  <div class="more"><button class="btn o" id="more" type="button" hidden data-t="more">Яна кўрсатиш</button></div>
+  <p class="note" data-t="note">Нарх ва мавжудликни сотувчи тасдиқлайди. Нархлар тахминий ва ўзгариши мумкин. Товар расмлари ишлаб чиқарувчи ва glotr.uz каталогидан олинган. «Намуна» белгили расм шу турдаги товарни кўрсатади, модель ва ранги фарқ қилиши мумкин.</p>
+</div></section>
+
+<style>
+.steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0;margin-top:30px;border:1px solid var(--line);border-radius:16px;overflow:hidden}
+.steps div{padding:26px;background:var(--card);position:relative}
+.steps div+div{border-left:1px solid var(--line)}
+.steps i{display:inline-grid;place-items:center;width:44px;height:44px;border-radius:50%;background:var(--gold);color:#111;font:italic 900 22px "Exo 2",sans-serif;margin-bottom:14px}
+.steps h3{font-size:21px;font-style:italic;margin-bottom:6px}
+.steps p{margin:0;color:var(--mute)}
+@media(max-width:820px){.steps{grid-template-columns:minmax(0,1fr)}.steps div+div{border-left:0;border-top:1px solid var(--line)}}
+</style>
+<section class="sec" id="tartib"><div class="w">
+  <h2 data-t="howh">Қандай буюртма берилади</h2>
+  <div class="steps">
+    <div><i>1</i><h3 data-t="s1">Товарни танланг</h3><p data-t="s1p">Каталогдан қидиринг ёки бўлим бўйича кўринг.</p></div>
+    <div><i>2</i><h3 data-t="s2">Саватга қўшинг</h3><p data-t="s2p">Керакли товарларни миқдори билан саватга қўшинг.</p></div>
+    <div><i>3</i><h3 data-t="s3">Сотувчига юборинг</h3><p data-t="s3p">Саватни Telegram орқали юборинг ёки қўнғироқ қилинг.</p></div>
+  </div>
+</div></section>
+
+<style>
+#aloqa{background:linear-gradient(180deg,var(--bg),#0b1426);border-top:1px solid var(--line)}
+.contact{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px;margin-top:28px}
+.box{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:24px}
+.box h3{font-size:22px;font-style:italic;margin-bottom:14px}
+.ppl{display:grid;gap:12px}
+.ppl a{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;padding:14px 16px;border-radius:12px;background:var(--bg);border:1px solid var(--line);text-decoration:none}
+.ppl a:hover{border-color:var(--gold)}
+.ppl b{font-size:17px}
+.ppl span{font:italic 800 20px "Exo 2",sans-serif;color:var(--gold2)}
+.links{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}
+.addr{font-size:19px;font-weight:700;margin:0 0 6px}
+.mute{color:var(--mute);margin:0 0 18px}
+@media(max-width:820px){.contact{grid-template-columns:minmax(0,1fr)}}
+footer{border-top:1px solid var(--line);padding:26px 0;color:var(--mute);font-size:14px}
+footer .w{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
+</style>
+<section class="sec" id="aloqa"><div class="w">
+  <h2 data-t="n_alo">Алоқа</h2>
+  <p class="sub" data-t="alosub">Нарх, мавжудлик ва етказиб бериш бўйича сотувчиларимизга мурожаат қилинг.</p>
+  <div class="contact">
+    <div class="box">
+      <h3 data-t="sellers">Сотувчилар</h3>
+      <div class="ppl">
+        <a href="tel:+998330032726"><b>Akmal</b><span>+998 33 003 27 26</span></a>
+        <a href="tel:+998944751500"><b>O'ktam</b><span>+998 94 475 15 00</span></a>
+      </div>
+      <div class="links">
+        <a class="btn" href="https://t.me/nur_electro_chat" target="_blank" rel="noopener">Telegram: @nur_electro_chat</a>
+        <a class="btn o" href="https://t.me/NUR_ELECTRO_N1" target="_blank" rel="noopener">Канал: @NUR_ELECTRO_N1</a>
+        <a class="btn o" href="https://www.instagram.com/nur_electro_n1/" target="_blank" rel="noopener">Instagram: @nur_electro_n1</a>
+      </div>
+      <div class="qrc"><img src="img/qr.png" alt="Telegram QR: @nur_electro_chat" width="140" height="160"><p data-t="qrc">Саволлар учун Telegram гуруҳимиз: @nur_electro_chat. Гуруҳ очиқ: манзил ва телефонингизни у ерга ёзманг.</p></div>
+    </div>
+    <div class="box">
+      <h3 data-t="addrh">Манзил</h3>
+      <p class="addr" data-t="addr">Самарқанд вилояти, Нуробод тумани, Наврўз қишлоғи, 20-уй</p>
+      <p class="mute" data-t="callfirst">Келишдан олдин товар борлигини телефон орқали аниқлаб олинг.</p>
+      <a class="btn" href="https://yandex.uz/maps/?text=Nurobod%20tumani%2C%20Navro%27z%20qishlog%27i%2C%2020-uy" target="_blank" rel="noopener" data-t="map">Харитада очиш</a>
+    </div>
+  </div>
+</div></section>
+<footer><div class="w"><span data-t="foot1">© NUR_ELECTRO, Нуробод. Сифат. Ишонч. Хавфсизлик.</span><span data-t="foot2">Каталог: омбор қолдиғи 10.12.2026</span></div></footer>
+
+<style>
+.dr{position:fixed;inset:0;z-index:50;display:none}
+.dr.open{display:block}
+.dr .sh{position:absolute;inset:0;background:rgba(0,0,0,.6)}
+.pn{position:absolute;top:0;right:0;bottom:0;width:min(460px,100%);background:var(--bg2);border-left:1px solid var(--line);display:flex;flex-direction:column}
+.pn .hd{display:flex;justify-content:space-between;align-items:center;padding:18px 20px;border-bottom:1px solid var(--line)}
+.pn .hd h3{font-size:24px;font-style:italic;white-space:nowrap}
+.hda{display:flex;gap:8px;align-items:center}
+.clr{white-space:nowrap;min-height:44px;padding:0 12px;border-radius:10px;border:1px solid #e5484d;background:transparent;color:#ff8a8f;font:700 14px Manrope,sans-serif;cursor:pointer}
+.clr[data-c="1"],#clear[data-c="1"]{background:#e5484d;color:#fff;border-color:#e5484d}
+.qty .del{border-color:#e5484d;color:#ff8a8f;margin-left:auto}
+.x{width:44px;height:44px;border-radius:10px;border:1px solid var(--line);background:var(--card);color:var(--ink);font-size:22px;cursor:pointer}
+.sc{flex:1;overflow:auto;overscroll-behavior:contain}
+.ls{padding:12px 20px}
+.li{display:grid;grid-template-columns:64px minmax(0,1fr);align-items:center;gap:6px 12px;padding:12px 0;border-bottom:1px solid var(--line)}
+.lt{width:64px;height:64px;border-radius:8px;background:#fff;object-fit:contain;display:block}
+.lt.cv{background:#e8eaee}
+.li .qty{grid-column:2}
+.li h4{margin:0;font-size:14px;overflow-wrap:anywhere}
+.li .sm{color:var(--mute);font-size:13px}
+.qty{display:flex;align-items:center;gap:4px}
+.qty button{width:44px;height:44px;border-radius:8px;border:1px solid var(--line);background:var(--card);color:var(--ink);font-size:18px;cursor:pointer}
+.qty input{width:56px;height:44px;text-align:center;background:var(--bg);color:var(--ink);border:1px solid var(--line);border-radius:8px;font:16px Manrope,sans-serif}
+.ft{padding:16px 20px;border-top:1px solid var(--line);display:grid;gap:10px}
+.tot{display:flex;justify-content:space-between;font-size:15px}
+.tot b{font:italic 800 24px "Exo 2",sans-serif;color:var(--gold2)}
+.ft .btn{justify-content:center;width:100%}
+.pay{border:0;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+.pay legend{font-size:14px;color:var(--mute);margin-bottom:8px;padding:0}
+.pay.two{grid-template-columns:repeat(2,minmax(0,1fr))}
+.adr{width:100%;min-height:44px;background:var(--bg);color:var(--ink);border:1px solid var(--line);border-radius:10px;padding:0 12px;font:16px Manrope,sans-serif}
+.hint{margin:6px 0 0;font-size:13px;color:var(--mute)}
+.adr.bad{border:2px solid #e5484d}#tg.off{opacity:.55}
+.pay label{position:relative}
+.pay.cust .adr{position:static;opacity:1;height:auto;cursor:text}@media(max-width:480px){.pay.cust{grid-template-columns:minmax(0,1fr)}}
+.pay input{position:absolute;opacity:0;inset:0;width:100%;height:100%;margin:0;cursor:pointer}
+.pay span{display:flex;align-items:center;justify-content:center;min-height:44px;border-radius:10px;border:1px solid var(--line);background:var(--card);font-weight:700;font-size:15px}
+.pay input:checked+span{background:var(--gold);color:#111;border-color:var(--gold)}
+.pay input:focus-visible+span{outline:3px solid var(--blue);outline-offset:2px}
+.ft+.ft{border-top:1px solid var(--line)}.qrr{display:flex;gap:12px;align-items:center}.qrr img{border-radius:10px;flex:none}.qrr p{margin:0;font-size:13px;color:var(--mute)}
+@media(max-width:600px){.qrr{display:none}}
+.qrc{display:flex;gap:16px;align-items:center;margin-top:18px}.qrc img{border-radius:14px;flex:none}.qrc p{margin:0;color:var(--mute)}
+.ok{font-size:14px;color:#7fd99a;margin:0}.ok:empty{display:none}.ok.er{color:#ff8a8f;font-weight:700}
+.empty{color:var(--mute);padding:30px 0;text-align:center}
+</style>
+<div class="dr" id="dr" aria-hidden="true">
+  <div class="sh" id="shade"></div>
+  <div class="pn" role="dialog" data-ta="cart">
+    <div class="hd"><h3 data-t="cart">Сават</h3><div class="hda"><button class="clr" id="clear2" type="button" data-cf="Ростданми?" data-t="clr" data-tcf="clrcf">Тозалаш</button><button class="x" id="close" type="button" aria-label="Yopish">×</button></div></div>
+    <div class="sc"><div class="ls" id="ls"></div>
+    <div class="ft" id="form">
+      <fieldset class="pay two cust" id="cust"><legend data-t="custh">Исм ва телефон</legend>
+        <input id="cname" class="adr" type="text" maxlength="60" data-tp="nameph" placeholder="Исмингиз" autocomplete="name">
+        <input id="cphone" class="adr" type="tel" inputmode="tel" maxlength="22" data-tp="phoneph" placeholder="Телефон: 90 XXX XX XX" autocomplete="tel">
+      </fieldset>
+      <fieldset class="pay two" id="dlv"><legend data-t="dlvh">Олиб кетиш усули</legend>
+        <label><input type="radio" name="dlv" value="Y" id="dlvY"><span data-t="dY">Етказиб бериш</span></label>
+        <label><input type="radio" name="dlv" value="O" id="dlvO"><span data-t="dO">Ўзим олиб кетаман</span></label>
+      </fieldset>
+      <div id="adrBox" hidden><input id="adr" class="adr" type="text" data-tp="adrph" placeholder="Манзил: қишлоқ, кўча, уй" autocomplete="street-address" data-ta="adrph"><p class="hint" data-t="hint">Етказиб бериш нархи ва вақти сотувчи билан келишилади.</p></div>
+      <fieldset class="pay" id="pay"><legend data-t="payh">Тўлов тури</legend>
+        <label><input type="radio" name="pay" value="P" id="payP"><span data-t="pP">Пластик</span></label>
+        <label><input type="radio" name="pay" value="N" id="payN"><span data-t="pN">Нақд</span></label>
+        <label><input type="radio" name="pay" value="A" id="payA"><span data-t="pA">Аралаш</span></label>
+      </fieldset>
+    </div></div>
+    <div class="ft">
+      <div class="tot"><span data-t="total">Тахминий жами</span><b id="tot">0 сўм</b></div>
+      <p class="ok" id="ok" role="status"></p>
+      <p class="hint" data-t="priv" style="margin:0">Буюртма фақат сотувчининг шахсий чатига боради, бошқалар кўрмайди.</p>
+      <a class="btn" id="tg" href="#" target="_blank" rel="noopener" data-t="tg">Akmal'га Telegram'да юбориш</a>
+      <div class="qrr"><img src="img/qr-akmal.png" alt="Telegram QR: Akmal" width="84" height="84"><p data-t="qrhint">Компьютердан бўлсангиз, QR кодни телефонда сканерланг: сотувчи Akmal билан шахсий чат очилади.</p></div>
+    </div>
+  </div>
+</div>
+
+<style>
+button.phw{display:block;width:calc(100% + 8px);padding:0;border:0;background:none;cursor:zoom-in;font:inherit;text-align:start}
+@media(max-width:600px){button.phw{width:100%}}
+.tt{display:block;width:100%;padding:0;border:0;background:none;color:inherit;font:inherit;text-align:start;cursor:pointer;overflow-wrap:anywhere}.tt:hover{color:var(--gold2)}
+.pd{position:fixed;inset:0;z-index:45;background:rgba(0,0,0,.72);display:none;place-items:center;padding:20px}.pd.open{display:grid}
+.pdc{position:relative;width:min(960px,100%);max-height:100%;overflow:auto;overscroll-behavior:contain;background:var(--bg2);border:1px solid var(--line);border-radius:18px;display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr)}
+.pdx{position:absolute;top:14px;right:14px;z-index:2;width:44px;height:44px;border-radius:10px;border:1px solid var(--line);background:var(--card);color:var(--ink);font-size:22px;cursor:pointer}
+.pdi{overflow:auto;background:#fff;height:min(560px,calc(100vh - 42px));border:0;padding:0;display:block;width:100%;cursor:zoom-in}
+.pdi img{display:block;width:100%;height:100%;object-fit:contain}.pdi.cv{background:#e8eaee}.pdi.z{cursor:zoom-out}.pdi.z img{width:220%;height:220%;max-width:none}
+.pdb{padding:26px 24px;display:flex;flex-direction:column;gap:14px}.pdb h2{font-size:24px;line-height:1.2;padding-right:56px;overflow-wrap:anywhere}.pdb .c{color:var(--blue);font-weight:700;font-size:14px}
+.pdb .p{font:italic 800 28px "Exo 2",Manrope,sans-serif;color:var(--gold2)}.pdb .p small{font:600 14px Manrope,sans-serif;color:var(--mute)}
+.pdb dl{display:grid;grid-template-columns:auto minmax(0,1fr);gap:6px 16px;margin:0;font-size:15px}.pdb dt{color:var(--mute)}.pdb dd{margin:0;font-weight:700}
+.pdb p{margin:0;font-size:15px;color:var(--mute)}.pdb p.sn{color:var(--ink);border:1px solid var(--line);border-radius:10px;padding:10px 12px}.pdb .add{min-height:48px;background:var(--gold);color:#111;width:100%}.pdb .cq input{flex:1}.pdb .btn{justify-content:center}
+@media(max-width:760px){.pd{padding:0;place-items:stretch}.pdc{grid-template-columns:minmax(0,1fr);align-content:start;border:0;border-radius:0;width:100%;height:100%}.pdx{position:fixed;top:10px;right:10px}.pdi{height:min(92vw,52vh)}.pdb{padding:20px}.pdb h2{padding-right:0;font-size:22px}}
+</style>
+<div class="pd" id="pd"><div class="pdc" role="dialog" aria-modal="true" aria-labelledby="pdt" id="pdc"></div></div>
+<div id="toast" role="status" aria-live="polite" hidden></div>
+<script>
+{
+// ЛИДлар базаси манзили (https://…). Бўш бўлса, база уланмаган: буюртма фақат Telegram'га боради. Махфий калит ёзманг.
+const LID_URL='https://script.google.com/macros/s/AKfycbydWqmIIHqwr2Wft_U_SJdv-n7NiVnLwfMT9KXp13m_Oy4XARCw8sCAYp-OV15bPTzM/exec';
+const ASOF='10.12.2026'; // қолдиқ санаси: catalog.json янгиланганда шу ерни ҳам ўзгартиринг
+const D={
+uz:{title:"NUR_ELECTRO — электр маҳсулотлари",n_bol:"Бўлимлар",n_dok:"Дўкон",n_kat:"Каталог",n_tar:"Қандай буюртма",n_alo:"Алоқа",cart:"Сават",
+h1:"Электр маҳсулотлари <em>бир манзилда</em>",lead:"Кабелдан люстрагача — 1 000+ электр товари бир жойда. Сифат, ишонч ва ҳалол нарх.",
+viewcat:"Каталогни кўриш",call:"Қўнғироқ:",f1:"номдаги товар омборда",f2:"маҳсулот бўлими",f3:"маслаҳатчи сотувчи",
+bolsub:"Бўлимни танланг — каталог шу бўлим бўйича очилади.",w1:"Уй ва таъмир",w1p:"Розетка, ўчиргич, лампа ва люстралар — хонадон учун керакли ҳамма нарса.",w2:"Электр монтаж",w2p:"Кабеллар, автоматлар, УЗО, щитлар, ҳисоблагичлар ва монтаж материаллари.",w3:"Усталар учун",w3p:"Асбоблар, ўлчов приборлари, пармалар, маҳкамлаш деталлари — иш учун бир жойда.",
+dok:"Дўконимиздан",doksub:"Пештахтадаги товарлар — ўзингиз келиб кўришингиз мумкин.",g1:"Dusel LED панеллар ва лампалар",g2:"GRANT ва CHINT автоматлар, пускателлар",g3:"Реле, таймер, вольт ва ампер ўлчагичлар",g4:"Ток трансформаторлари, релелар, клеммалар",
+katsub:"Омборда бор товарлар. Керакли товарни саватга қўшинг ва сотувчига юборинг.",qph:"Қидириш: кабель, розетка, автомат 25A, LED…",sf:"Расмлилари олдин",sn:"Номи бўйича",spa:"Арзонидан қимматига",spd:"Қимматидан арзонига",asof:"Қолдиқ ва нархлар: {date} ҳолатига",more:"Яна кўрсатиш",
+note:"Нарх ва мавжудликни сотувчи тасдиқлайди. Нархлар тахминий ва ўзгариши мумкин. Товар расмлари ишлаб чиқарувчи ва glotr.uz каталогидан олинган. «Намуна» белгили расм шу турдаги товарни кўрсатади, модель ва ранги фарқ қилиши мумкин.",
+howh:"Қандай буюртма берилади",s1:"Товарни танланг",s1p:"Каталогдан қидиринг ёки бўлим бўйича кўринг.",s2:"Саватга қўшинг",s2p:"Керакли товарларни миқдори билан саватга қўшинг.",s3:"Сотувчига юборинг",s3p:"Саватни Telegram орқали юборинг ёки қўнғироқ қилинг.",
+alosub:"Нарх, мавжудлик ва етказиб бериш бўйича сотувчиларимизга мурожаат қилинг.",sellers:"Сотувчилар",addrh:"Манзил",addr:"Самарқанд вилояти, Нуробод тумани, Наврўз қишлоғи, 20-уй",callfirst:"Келишдан олдин товар борлигини телефон орқали аниқлаб олинг.",map:"Харитада очиш",
+foot1:"© NUR_ELECTRO, Нуробод. Сифат. Ишонч. Хавфсизлик.",foot2:"Каталог: омбор қолдиғи {date}",
+clr:"Тозалаш",clrcf:"Ростданми?",total:"Тахминий жами",custh:"Исм ва телефон",nameph:"Исмингиз",phoneph:"Телефон: 90 XXX XX XX",ename:"Исмингизни ёзинг.",ephone:"Бундай рақам йўқ ёки тўлиқ эмас. Ҳақиқий телефон рақамингизни ёзинг, масалан: 90 XXX XX XX.",mdate:"Сана",mname:"Мижоз",mphone:"Телефон",dlvh:"Олиб кетиш усули",dY:"Етказиб бериш",dO:"Ўзим олиб кетаман",adrph:"Манзил: қишлоқ, кўча, уй",hint:"Етказиб бериш нархи ва вақти сотувчи билан келишилади.",payh:"Тўлов тури",pP:"Пластик",pN:"Нақд",pA:"Аралаш",tg:"Akmal'га Telegram'да юбориш",priv:"Буюртма фақат сотувчининг шахсий чатига боради, бошқалар кўрмайди.",
+all:"Ҳаммаси",nom:"номдаги товар",found:"{n} та товар топилди",low:"Кам қолди",inst:"Омборда бор",sample:"Намуна",add:"+ Саватга",nf:"Ҳеч нарса топилмади. Бошқа сўз билан қидиринг ёки сотувчига қўнғироқ қилинг.",som:"сўм",instk:"омборда",cempty:"Сават бўш. Каталогдан товар қўшинг.",
+maxq:"Омборда фақат {q} {u} бор. Бундан кўп буюртма қилиб бўлмайди.",ecart:"Аввал саватга товар қўшинг.",edlv:"Олиб кетиш усулини танланг: етказиб бериш ёки ўзим олиб кетаман.",eadr:"Етказиб бериш манзилини ёзинг.",epay:"Тўлов турини танланг: пластик, нақд ёки аралаш.",cbare:"Сават бўш.",cleared:"Сават тозаланди.",qrhint:"Компьютердан бўлсангиз, QR кодни телефонда сканерланг: сотувчи Akmal билан шахсий чат очилади.",qrc:"Саволлар учун Telegram гуруҳимиз: @nur_electro_chat. Гуруҳ очиқ: манзил ва телефонингизни у ерга ёзманг.",copied:"Буюртма матни тайёр. Telegram'да «Юбориш»ни босинг. Матн чиқмаса, ёзиш жойига «Вставить» қилинг — у нусхаланган.",fail:"Каталогни юклаб бўлмади. Сотувчига қўнғироқ қилинг: +998 33 003 27 26",
+mtitle:"NUR_ELECTRO, буюртма (сават):",mdlv:"Олиб кетиш",madr:"манзил",mpay:"Тўлов тури",mnone:"танланмаган",mconf:"Нарх ва мавжудликни тасдиқлаб беринг.",mP:"Пластик карта",mN:"Нақд",mA:"Аралаш (нақд + пластик)",
+prev:"Олдинги",next:"Кейинги",srt:"Саралаш",dec:"Камайтириш",inc:"Кўпайтириш",qty:"Миқдор",del:"Саватдан олиб ташлаш",close:"Ёпиш",
+t:{qandil:'Қандил',fonar:'Фонар',freon:'Фреон',rele:'Реле',lampa:'Люстра лампаси',tungi:'Тунги чироқ'},
+u:{dona:"дона",metr:"метр",kg:"кг",gr:"гр"},
+c:{kabel:"Кабель ва монтаж",rozetka:"Розетка ва ўчиргич",avtomat:"Автомат ва щит",yoritish:"Ёритиш",qandil:"Қандиллар (люстра)",asbob:"Асбоблар",mahkam:"Болт ва маҳкамлаш",kond:"Кондиционер учун",boshqa:"Бошқа товарлар"}},
+ru:{title:"NUR_ELECTRO — электротовары",n_bol:"Разделы",n_dok:"Магазин",n_kat:"Каталог",n_tar:"Как заказать",n_alo:"Контакты",cart:"Корзина",
+h1:"Электротовары <em>в одном месте</em>",lead:"От кабеля до люстры — 1 000+ электротоваров в одном месте. Качество, надёжность и честная цена.",
+viewcat:"Смотреть каталог",call:"Позвонить:",f1:"товаров на складе",f2:"разделов",f3:"продавца-консультанта",
+bolsub:"Выберите раздел — каталог откроется по нему.",w1:"Дом и ремонт",w1p:"Розетки, выключатели, лампы и люстры — всё необходимое для дома.",w2:"Электромонтаж",w2p:"Кабели, автоматы, УЗО, щиты, счётчики и монтажные материалы.",w3:"Для мастеров",w3p:"Инструменты, измерительные приборы, свёрла и крепёж — всё для работы в одном месте.",
+dok:"Наш магазин",doksub:"Товары на витрине — приходите и посмотрите сами.",g1:"LED-панели и лампы Dusel",g2:"Автоматы и пускатели GRANT и CHINT",g3:"Реле, таймеры, вольтметры и амперметры",g4:"Трансформаторы тока, реле, клеммы",
+katsub:"Товары в наличии. Добавьте нужное в корзину и отправьте продавцу.",qph:"Поиск: кабель, розетка, автомат 25A, LED…",sf:"Сначала с фото",sn:"По названию",spa:"Сначала дешёвые",spd:"Сначала дорогие",asof:"Остатки и цены на {date}",more:"Показать ещё",
+note:"Цену и наличие подтверждает продавец. Цены ориентировочные и могут меняться. Фото товаров взяты у производителей и из каталога glotr.uz. Фото с пометкой «Образец» показывает тип товара — модель и цвет могут отличаться.",
+howh:"Как сделать заказ",s1:"Выберите товар",s1p:"Ищите в каталоге или смотрите по разделам.",s2:"Добавьте в корзину",s2p:"Добавьте нужные товары в корзину с количеством.",s3:"Отправьте продавцу",s3p:"Отправьте корзину через Telegram или позвоните.",
+alosub:"По ценам, наличию и доставке обращайтесь к нашим продавцам.",sellers:"Продавцы",addrh:"Адрес",addr:"Самаркандская область, Нурабадский район, кишлак Навруз, дом 20",callfirst:"Перед визитом уточните наличие по телефону.",map:"Открыть на карте",
+foot1:"© NUR_ELECTRO, Нурабад. Качество. Надёжность. Безопасность.",foot2:"Каталог: остатки склада на {date}",
+clr:"Очистить",clrcf:"Точно?",total:"Итого (примерно)",custh:"Имя и телефон",nameph:"Ваше имя",phoneph:"Телефон: 90 XXX XX XX",ename:"Укажите ваше имя.",ephone:"Такого номера нет или он неполный. Укажите свой настоящий номер, например: 90 XXX XX XX.",mdate:"Дата",mname:"Клиент",mphone:"Телефон",dlvh:"Способ получения",dY:"Доставка",dO:"Самовывоз",adrph:"Адрес: кишлак, улица, дом",hint:"Стоимость и время доставки согласуются с продавцом.",payh:"Способ оплаты",pP:"Карта",pN:"Наличные",pA:"Смешанная",tg:"Отправить Акмалу в Telegram",priv:"Заказ уходит только в личный чат продавца, другие его не видят.",
+all:"Все",nom:"товаров",found:"Найдено товаров: {n}",low:"Мало осталось",inst:"В наличии",sample:"Образец",add:"+ В корзину",nf:"Ничего не найдено. Попробуйте другое слово или позвоните продавцу.",som:"сум",instk:"на складе",cempty:"Корзина пуста. Добавьте товары из каталога.",
+maxq:"На складе только {q} {u}. Больше заказать нельзя.",ecart:"Сначала добавьте товары в корзину.",edlv:"Выберите способ получения: доставка или самовывоз.",eadr:"Укажите адрес доставки.",epay:"Выберите способ оплаты: карта, наличные или смешанная.",cbare:"Корзина пуста.",cleared:"Корзина очищена.",qrhint:"Если вы с компьютера, отсканируйте QR-код телефоном: откроется личный чат с продавцом Акмалом.",qrc:"Наша Telegram-группа для вопросов: @nur_electro_chat. Группа открытая: не пишите там адрес и телефон.",copied:"Текст заказа готов. В Telegram нажмите «Отправить». Если текста нет, вставьте его в поле ввода — он скопирован.",fail:"Не удалось загрузить каталог. Позвоните продавцу: +998 33 003 27 26",
+mtitle:"NUR_ELECTRO, заказ (корзина):",mdlv:"Получение",madr:"адрес",mpay:"Оплата",mnone:"не выбрано",mconf:"Подтвердите, пожалуйста, цену и наличие.",mP:"Банковская карта",mN:"Наличные",mA:"Смешанная (наличные + карта)",
+prev:"Назад",next:"Вперёд",srt:"Сортировка",dec:"Уменьшить",inc:"Увеличить",qty:"Количество",del:"Удалить из корзины",close:"Закрыть",
+t:{qandil:'Люстра',fonar:'Фонарь',freon:'Фреон',rele:'Реле',lampa:'Лампа для люстры',tungi:'Ночник'},
+u:{dona:"шт",metr:"м",kg:"кг",gr:"г"},
+c:{kabel:"Кабель и монтаж",rozetka:"Розетки и выключатели",avtomat:"Автоматы и щиты",yoritish:"Освещение",qandil:"Люстры",asbob:"Инструменты",mahkam:"Крепёж",kond:"Для кондиционеров",boshqa:"Другие товары"}},
+en:{title:"NUR_ELECTRO — electrical goods",n_bol:"Categories",n_dok:"Store",n_kat:"Catalog",n_tar:"How to order",n_alo:"Contact",cart:"Cart",
+h1:"Electrical goods <em>in one place</em>",lead:"From cables to chandeliers — 1,000+ electrical products in one place. Quality, trust and fair prices.",
+viewcat:"View catalog",call:"Call:",f1:"items in stock",f2:"categories",f3:"sales consultants",
+bolsub:"Choose a category — the catalog opens filtered by it.",w1:"Home & repair",w1p:"Sockets, switches, lamps and chandeliers — everything your home needs.",w2:"Electrical installation",w2p:"Cables, breakers, RCDs, panels, meters and installation materials.",w3:"For tradespeople",w3p:"Tools, measuring devices, drill bits and fasteners — everything for the job in one place.",
+dok:"From our store",doksub:"Products on our shelves — come and see for yourself.",g1:"Dusel LED panels and bulbs",g2:"GRANT and CHINT breakers and contactors",g3:"Relays, timers, volt and amp meters",g4:"Current transformers, relays, terminals",
+katsub:"Items in stock. Add what you need to the cart and send it to the seller.",qph:"Search: cable, socket, breaker 25A, LED…",sf:"With photos first",sn:"By name",spa:"Price: low to high",spd:"Price: high to low",asof:"Stock and prices as of {date}",more:"Show more",
+note:"The seller confirms price and availability. Prices are approximate and may change. Product photos come from manufacturers and the glotr.uz catalog. Photos marked “Sample” show the product type — model and colour may differ.",
+howh:"How to order",s1:"Choose products",s1p:"Search the catalog or browse by category.",s2:"Add to cart",s2p:"Add the items you need with quantities.",s3:"Send to the seller",s3p:"Send your cart via Telegram or give us a call.",
+alosub:"Contact our sellers about prices, availability and delivery.",sellers:"Sellers",addrh:"Address",addr:"20 Navro'z village, Nurobod district, Samarkand region",callfirst:"Please call to check availability before visiting.",map:"Open map",
+foot1:"© NUR_ELECTRO, Nurobod. Quality. Trust. Safety.",foot2:"Catalog: stock as of {date}",
+clr:"Clear",clrcf:"Sure?",total:"Estimated total",custh:"Name and phone",nameph:"Your name",phoneph:"Phone: 90 XXX XX XX",ename:"Enter your name.",ephone:"This number doesn't exist or is incomplete. Enter your real phone number, for example: 90 XXX XX XX.",mdate:"Date",mname:"Customer",mphone:"Phone",dlvh:"Delivery method",dY:"Delivery",dO:"Pickup",adrph:"Address: village, street, house",hint:"Delivery cost and time are agreed with the seller.",payh:"Payment",pP:"Card",pN:"Cash",pA:"Mixed",tg:"Send to Akmal on Telegram",priv:"Your order goes only to the seller's private chat. Nobody else sees it.",
+all:"All",nom:"items",found:"{n} items found",low:"Low stock",inst:"In stock",sample:"Sample",add:"+ Add to cart",nf:"Nothing found. Try another word or call the seller.",som:"UZS",instk:"in stock",cempty:"Your cart is empty. Add items from the catalog.",
+maxq:"Only {q} {u} in stock. You can't order more.",ecart:"Add items to the cart first.",edlv:"Choose a delivery method: delivery or pickup.",eadr:"Enter the delivery address.",epay:"Choose payment: card, cash or mixed.",cbare:"Cart is empty.",cleared:"Cart cleared.",qrhint:"On a computer? Scan the QR code with your phone to open a private chat with Akmal, our seller.",qrc:"Our Telegram group for questions: @nur_electro_chat. The group is public, so don't post your address or phone there.",copied:"Order text is ready. Tap Send in Telegram. If the text is missing, paste it into the message box — it's been copied.",fail:"Couldn't load the catalog. Call the seller: +998 33 003 27 26",
+mtitle:"NUR_ELECTRO, order (cart):",mdlv:"Delivery",madr:"address",mpay:"Payment",mnone:"not selected",mconf:"Please confirm price and availability.",mP:"Bank card",mN:"Cash",mA:"Mixed (cash + card)",
+prev:"Previous",next:"Next",srt:"Sort",dec:"Decrease",inc:"Increase",qty:"Quantity",del:"Remove from cart",close:"Close",
+t:{qandil:'Chandelier',fonar:'Flashlight',freon:'Freon',rele:'Relay',lampa:'Chandelier bulb',tungi:'Night light'},
+u:{dona:"pcs",metr:"m",kg:"kg",gr:"g"},
+c:{kabel:"Cables & installation",rozetka:"Sockets & switches",avtomat:"Breakers & panels",yoritish:"Lighting",qandil:"Chandeliers",asbob:"Tools",mahkam:"Fasteners",kond:"Air conditioning parts",boshqa:"Other products"}}
+};
+let L='uz';try{const l=localStorage.getItem('ne_lang');if(D[l])L=l}catch(e){}
+const T=k=>String(D[L][k]??D.uz[k]??k).replace('{date}',ASOF);
+const U=u=>D[L].u[u]||u;
+const CI={
+ kabel:'<path d="M6 34c8 0 8-20 16-20s8 20 16 20" stroke="#ffc61a" stroke-width="4" fill="none" stroke-linecap="round"/><path d="M6 24c8 0 8-10 16-10s8 10 16 10" stroke="#2f8bff" stroke-width="4" fill="none" stroke-linecap="round"/>',
+ rozetka:'<rect x="6" y="6" width="32" height="32" rx="7" fill="none" stroke="#ffc61a" stroke-width="3.5"/><circle cx="16" cy="22" r="3" fill="#2f8bff"/><circle cx="28" cy="22" r="3" fill="#2f8bff"/>',
+ avtomat:'<rect x="8" y="5" width="12" height="34" rx="3" fill="none" stroke="#ffc61a" stroke-width="3.5"/><rect x="24" y="5" width="12" height="34" rx="3" fill="none" stroke="#ffc61a" stroke-width="3.5"/><rect x="11" y="15" width="6" height="8" fill="#2f8bff"/><rect x="27" y="21" width="6" height="8" fill="#2f8bff"/>',
+ yoritish:'<path d="M22 5a12 12 0 0 0-7 22v5h14v-5a12 12 0 0 0-7-22z" fill="none" stroke="#ffc61a" stroke-width="3.5"/><path d="M16 38h12" stroke="#2f8bff" stroke-width="4" stroke-linecap="round"/>',
+ qandil:'<path d="M22 3v8" stroke="#9aa8c2" stroke-width="2"/><path d="M8 16h28l-4 7H12z" fill="#ffc61a"/><path d="M12 23l-3 8M22 23v9M32 23l3 8" stroke="#ffc61a" stroke-width="2.5"/><circle cx="9" cy="34" r="3.5" fill="#2f8bff"/><circle cx="22" cy="35" r="3.5" fill="#2f8bff"/><circle cx="35" cy="34" r="3.5" fill="#2f8bff"/>',
+ asbob:'<path d="M10 34l14-14" stroke="#ffc61a" stroke-width="5" stroke-linecap="round"/><circle cx="30" cy="14" r="8" fill="none" stroke="#2f8bff" stroke-width="3.5"/>',
+ mahkam:'<path d="M14 6h16l6 10-14 22L8 16z" fill="none" stroke="#ffc61a" stroke-width="3.5" stroke-linejoin="round"/><circle cx="22" cy="17" r="4" fill="#2f8bff"/>',
+ kond:'<rect x="5" y="9" width="34" height="16" rx="4" fill="none" stroke="#ffc61a" stroke-width="3.5"/><path d="M13 31v4M22 31v6M31 31v4" stroke="#2f8bff" stroke-width="3.5" stroke-linecap="round"/>',
+ boshqa:'<path d="M24 4L10 25h11l-3 15 16-23H23z" fill="#ffc61a"/>'};
+const CATS=Object.keys(CI);
+const CA={kabel:'kabel',rozetka:'rozetka',avtomat:'avtomat',yoritish:'yoritish',qandil:'qandil lyustra',asbob:'asbob',mahkam:'bolt',kond:'konditsioner',boshqa:''}; // лотинча қидирув
+const CN=k=>D[L].c[k];
+const NM=x=>x.t?`${D[L].t[x.t]} ${x.n}`:x.n;
+const $=id=>document.getElementById(id);
+// товар ойнаси матнлари
+const PX={"uz": {"desc": "Тавсиф", "cat": "Бўлим", "st": "Омборда", "code": "Омбор коди", "w": "Қувват", "a": "Ток", "s": "Кесим", "p": "Қутблар сони", "samp": "Бу намуна расм. Товарнинг аниқ расмини сотувчидан сўраб олинг.", "ask": "Сотувчидан сўраш", "askt": "Ассалому алайкум! Шу товар ҳақида маълумот ва расм юборсангиз:", "zoom": "Расмни катталаштириш", "more": "Батафсил кўриш", "tip": {"kabel": "Олишдан олдин керакли узунлик, кесим ва симлар сонини сотувчи билан аниқлаб олинг.", "rozetka": "Ранги ва рамкага мос келишини сотувчидан сўраб олинг.", "avtomat": "Керакли ток ва қутблар сонини электрик билан аниқлаб олинг.", "yoritish": "Қуввати, цоколи ва ёруғлик рангини сотувчидан сўраб олинг.", "qandil": "Ўлчами, ранги ва лампалар сонини сотувчидан сўраб олинг.", "": "Модели, ранги ва ўлчамини сотувчидан сўраб олинг."}}, "ru": {"desc": "Описание", "cat": "Раздел", "st": "На складе", "code": "Код товара", "w": "Мощность", "a": "Ток", "s": "Сечение", "p": "Число полюсов", "samp": "Это фото-образец. Точное фото товара запросите у продавца.", "ask": "Спросить продавца", "askt": "Здравствуйте! Пришлите, пожалуйста, информацию и фото этого товара:", "zoom": "Увеличить фото", "more": "Подробнее", "tip": {"kabel": "Перед покупкой уточните у продавца нужную длину, сечение и число жил.", "rozetka": "Уточните у продавца цвет и совместимость с рамкой.", "avtomat": "Нужный ток и число полюсов уточните у электрика.", "yoritish": "Уточните у продавца мощность, цоколь и цвет света.", "qandil": "Уточните у продавца размер, цвет и количество ламп.", "": "Уточните у продавца модель, цвет и размер."}}, "en": {"desc": "Description", "cat": "Category", "st": "In stock", "code": "Item code", "w": "Power", "a": "Current", "s": "Cross-section", "p": "Poles", "samp": "This is a sample photo. Ask the seller for a photo of the exact item.", "ask": "Ask the seller", "askt": "Hello! Could you send me details and a photo of this item:", "zoom": "Zoom photo", "more": "View details", "tip": {"kabel": "Before buying, confirm the length, cross-section and number of cores with the seller.", "rozetka": "Ask the seller about the color and whether it fits your frame.", "avtomat": "Check the current rating and number of poles you need with an electrician.", "yoritish": "Ask the seller about power, socket type and light color.", "qandil": "Ask the seller about size, color and number of bulbs.", "": "Ask the seller about the model, color and size."}}};
+const PT=k=>PX[L][k];
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const fmt=n=>(Number.isInteger(+n)?Math.round(n).toLocaleString('ru-RU'):(+n).toLocaleString('ru-RU',{maximumFractionDigits:2})).replace(/\u00a0/g,' ');
+const nz=s=>s.toLowerCase().replace(/[’‘ʻʼ`]/g,"'").replace(/ё/g,'е');
+let items=[],byId={},st={q:'',cat:'',sort:'f',lim:60,cart:{}};
+try{const c=JSON.parse(localStorage.getItem('ne_cart')||'{}');if(c&&typeof c==='object')st.cart=c}catch(e){}
+const save=()=>{try{localStorage.setItem('ne_cart',JSON.stringify(st.cart))}catch(e){}};
+
+function applyLang(){
+  document.documentElement.lang=L==='uz'?'uz-Cyrl':L;document.title=T('title');
+  document.querySelectorAll('[data-t]').forEach(e=>{e.textContent=T(e.dataset.t)});
+  document.querySelectorAll('[data-th]').forEach(e=>{e.innerHTML=T(e.dataset.th)});
+  document.querySelectorAll('[data-tp]').forEach(e=>{e.placeholder=T(e.dataset.tp);if(e.id==='cname'||e.id==='cphone')e.setAttribute('aria-label',T(e.dataset.tp))});
+  document.querySelectorAll('[data-ta]').forEach(e=>e.setAttribute('aria-label',T(e.dataset.ta)));
+  document.querySelectorAll('[data-tcf]').forEach(e=>{e.dataset.cf=T(e.dataset.tcf);e.dataset.c=''});
+  $('close').setAttribute('aria-label',T('close'));
+  document.querySelectorAll('#lng button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.l===L));
+  chips();if(items.length){cats();list()}cart();say('');
+}
+function chips(){
+  $('chips').innerHTML=[{k:'',t:T('all')},...CATS.map(k=>({k,t:CN(k)}))].map(c=>`<button type="button" data-k="${c.k}" aria-pressed="${st.cat===c.k}">${esc(c.t)}</button>`).join('');
+  const c=$('chips'),a=c.querySelector('[aria-pressed=true]');if(a)c.scrollLeft=a.offsetLeft-c.offsetLeft-12;
+}
+function cats(){
+  const n={};items.forEach(x=>n[x.k]=(n[x.k]||0)+1);
+  $('cats').innerHTML=CATS.map(k=>`<button class="cat" type="button" data-k="${k}"><svg viewBox="0 0 44 44" aria-hidden="true">${CI[k]}</svg><div><b>${esc(CN(k))}</b><span>${n[k]||0} ${esc(T('nom'))}</span></div></button>`).join('');
+}
+function card(x){const on=st.cart[x.id],u=esc(U(x.u));return `<article class="it" id="it${esc(x.id)}">${x.i?`<button type="button" class="phw" data-o="${x.id}" aria-label="${esc(PT('more'))}: ${esc(x.n)}"><img class="ph${x.nm?' cv':''}" loading="lazy" src="img/${esc(x.i)}.jpg" alt="${esc(NM(x))}">${x.nm?`<span class="nb">${esc(T('sample'))}</span>`:''}</button>`:''}<span class="c">${esc(CN(x.k))}</span><h3><button type="button" class="tt" data-o="${x.id}">${esc(NM(x))}</button></h3><span class="st${x.s===1?' l':''}">${esc(T(x.s===1?'low':'inst'))}: <b>${fmt(x.q)} ${u}</b></span><div class="row"><span class="p">≈ ${fmt(x.p)} <small>${esc(T('som'))} / ${u}</small></span>${on?`<div class="cq"><button type="button" data-q="-1" data-id="${esc(x.id)}" aria-label="${esc(T('dec'))}">−</button><input id="cq${esc(x.id)}" inputmode="decimal" value="${fmt(on)}" data-id="${esc(x.id)}" aria-label="${esc(T('qty'))}"><button type="button" data-q="1" data-id="${esc(x.id)}" aria-label="${esc(T('inc'))}"${on>=x.q?' disabled':''}>+</button></div>`:`<button class="add" type="button" data-id="${esc(x.id)}">${esc(T('add'))}</button>`}</div></article>`}
+function upd(i){const e=$('it'+i),x=byId[i];if(!e||!x)return;const f=document.activeElement,k=f&&e.contains(f)?(f.dataset.q||(f.tagName==='INPUT'?'i':'1')):0;const t=document.createElement('template');t.innerHTML=card(x);e.querySelector('.row').replaceWith(t.content.querySelector('.row'));if(k){const n=k==='i'?e.querySelector('.cq input'):e.querySelector(`button[data-q="${k}"]:not(:disabled)`);(n||e.querySelector('.row button')).focus()}}
+function list(){
+  const words=nz(st.q).split(/\s+/).filter(Boolean);
+  let r=items.filter(x=>(!st.cat||x.k===st.cat)&&words.every(w=>x._s.includes(w)));
+  if(st.sort==='pa')r.sort((a,b)=>a.p-b.p);else if(st.sort==='pd')r.sort((a,b)=>b.p-a.p);else if(st.sort==='f')r.sort((a,b)=>((a.i?(a.nm?1:0):2)-(b.i?(b.nm?1:0):2))||a.n.localeCompare(b.n));else r.sort((a,b)=>(/^\d/.test(a.n)-/^\d/.test(b.n))||a.n.localeCompare(b.n));
+  $('cnt').textContent=T('found').replace('{n}',r.length);
+  $('grid').innerHTML=r.slice(0,st.lim).map(card).join('')||`<p class="empty">${esc(T('nf'))}</p>`;
+  $('more').hidden=r.length<=st.lim;
+}
+function cart(){
+  const f=document.activeElement,fk=f&&$('ls').contains(f)?[f.dataset.id,f.dataset.d]:0;
+  const ids=Object.keys(st.cart).filter(i=>byId[i]);
+  $('cartN').textContent=ids.length;
+  let t=0;
+  $('ls').innerHTML=ids.map(i=>{const x=byId[i],q=st.cart[i],u=esc(U(x.u));t+=x.p*q;return `<div class="li">${x.i?`<img class="lt${x.nm?' cv':''}" src="img/${esc(x.i)}.jpg" alt="">`:'<span class="lt"></span>'}<div><h4>${esc(NM(x))}</h4><div class="sm">≈ ${fmt(x.p)} ${esc(T('som'))} / ${u} · ${esc(T('instk'))} ${fmt(x.q)} ${u}</div></div><div class="qty"><button type="button" data-d="-1" data-id="${i}" aria-label="${esc(T('dec'))}">−</button><input id="q${i}" inputmode="decimal" value="${fmt(q)}" data-id="${i}" aria-label="${esc(T('qty'))}"><button type="button" data-d="1" data-id="${i}" aria-label="${esc(T('inc'))}"${q>=x.q?' disabled':''}>+</button><button type="button" class="del" data-del="${i}" aria-label="${esc(T('del'))}">×</button></div></div>`}).join('')||`<p class="empty">${esc(T('cempty'))}</p>`;
+  $('tot').textContent=fmt(t)+' '+T('som');
+  if(fk){const n=[...$('ls').querySelectorAll('[data-id]')].filter(e=>e.dataset.id===fk[0]);(n.find(e=>e.dataset.d===fk[1]&&!e.disabled)||n.find(e=>!e.disabled)||$('close')).focus()}
+  const ms=miss();$('tg').href=ms?'#':'https://t.me/+998330032726?text='+encodeURIComponent(text());$('tg').classList.toggle('off',!!ms);
+  save();if(typeof pid!=='undefined')pdraw();
+}
+// Фақат Ўзбекистон рақами: 9 рақам ёки 998 билан 12 рақам. Код рўйхатда бўлиши шарт (мобил + шаҳар кодлари)
+const CODES='20 33 50 55 70 77 80 87 88 90 91 92 93 94 95 97 98 99 61 62 65 66 67 69 71 72 73 74 75 76 78 79'.split(' ');
+function tel(s){s=String(s||'');if(/[^\d\s()+\-.]/.test(s))return '';const d=s.replace(/\D/g,''),u=d.length===9?d:d.length===12&&d.startsWith('998')?d.slice(3):'',n=u.slice(2);
+  if(!CODES.includes(u.slice(0,2))||/^(\d)\1{6}$/.test(n)||n==='1234567'||n==='7654321')return '';
+  return `+998 ${u.slice(0,2)} ${u.slice(2,5)} ${u.slice(5,7)} ${u.slice(7)}`}
+const miss=()=>!Object.keys(st.cart).length?'ecart':!st.name?'ename':!tel(st.phone)?'ephone':!st.dlv?'edlv':(st.dlv==='Y'&&!st.adr)?'eadr':!st.pay?'epay':'';
+function text(){
+  const ids=Object.keys(st.cart).filter(i=>byId[i]);let t=0;
+  const Ls=ids.map((i,n)=>{const x=byId[i],q=st.cart[i];t+=x.p*q;return `${n+1}. ${NM(x)} — ${fmt(q)} ${U(x.u)}`});
+  const dl=st.dlv?T('d'+st.dlv):T('mnone'),pv=st.pay?T('m'+st.pay):T('mnone');
+  const p2=n=>String(n).padStart(2,'0'),w=new Date();
+  return `${T('mtitle')}\n${T('mdate')}: ${p2(w.getDate())}.${p2(w.getMonth()+1)}.${w.getFullYear()} ${p2(w.getHours())}:${p2(w.getMinutes())}\n${T('mname')}: ${st.name||T('mnone')}\n${T('mphone')}: ${tel(st.phone)||T('mnone')}\n${Ls.join('\n')}\n${T('total')}: ${fmt(t)} ${T('som')}\n${T('mdlv')}: ${dl}${st.dlv==='Y'&&st.adr?` — ${T('madr')}: ${st.adr}`:''}\n${T('mpay')}: ${pv}\n${T('mconf')}`;
+}
+const say=(m,er)=>{$('ok').textContent=m;$('ok').classList.toggle('er',!!er)};
+let back=null;const PN=x=>typeof NM==='function'?NM(x):x.n;
+function specs(x){const o=[],n=' '+x.n.replace(/А/g,'A').replace(/Р/g,'P')+' ',m=(re,k,f)=>{const v=n.match(re);if(v)o.push([PT(k),f(v)])};
+  if(['yoritish','qandil'].includes(x.k))m(/[\s(](\d+(?:[.,]\d+)?)\s?[Ww](?=[\s(),/])/,'w',v=>v[1]+' W');
+  if(x.k==='avtomat'){m(/[\s(](\d{1,4})\s?A(?=[\s(),])/,'a',v=>v[1]+' A');m(/\s([1-4])P(?=[\s(+])/,'p',v=>v[1]+'P')}
+  if(x.k==='kabel'){const v=[...n.matchAll(/(?<![\d.,])([1-9])\s?\*\s?(\d+(?:[.,]\d+)?)(?![\d.,*])/g)];if(v.length)o.push([PT('s'),v.map(q=>`${q[1]} × ${q[2].replace('.',',')}`).join(' + ')+(L==='en'?' mm²':' мм²')])}
+  return o}
+let pid=null,mine=false,pback=null;
+function pdraw(){const x=pid!==null&&byId[pid];if(!x)return;const u=esc(U(x.u)),on=st.cart[x.id],f=document.activeElement,fk=f&&$('pdc').contains(f)?f.dataset.f:0,id=esc(x.id);
+  const d=[[PT('cat'),CN(x.k)],...specs(x),[PT('st'),`${fmt(x.q)} ${U(x.u)}`],...(+x.id>=10000?[[PT('code'),x.id]]:[])];
+  const z=$('pdc').querySelector('.pdi')?.classList.contains('z')&&$('pdc').dataset.i===String(x.id),sy=$('pdc').scrollTop;$('pdc').dataset.i=x.id;
+  $('pdc').innerHTML=`<button type="button" class="pdx" data-f="x" aria-label="${esc(T('close'))}">×</button>${x.i?`<button type="button" class="pdi${x.nm?' cv':''}${z?' z':''}" data-f="z" aria-label="${esc(PT('zoom'))}"><img src="img/${esc(x.i)}.jpg" alt="${esc(PN(x))}"></button>`:'<span></span>'}<div class="pdb"><h2 id="pdt">${esc(PN(x))}</h2><div class="p">≈ ${fmt(x.p)} <small>${esc(T('som'))} / ${u}</small></div>${on?`<div class="cq"><button type="button" data-f="-" aria-label="${esc(T('dec'))}">−</button><input id="pdq" data-f="i" inputmode="decimal" value="${esc(fmt(on))}" aria-label="${esc(T('qty'))}"><button type="button" data-f="+" aria-label="${esc(T('inc'))}"${on>=x.q?' disabled':''}>+</button></div>`:`<button type="button" class="add" data-f="+">${esc(T('add'))}</button>`}<dl>${d.map(([a,b])=>`<dt>${esc(a)}</dt><dd>${esc(b)}</dd>`).join('')}</dl>${x.nm?`<p class="sn">${esc(PT('samp'))}</p>`:''}<p>${esc(PT('tip')[x.k]||PT('tip')[''])}</p><a class="btn o" data-f="a" target="_blank" rel="noopener" href="https://t.me/+998330032726?text=${encodeURIComponent(PT('askt')+'\n'+PN(x)+(+x.id>=10000?` (${x.id})`:''))}">${esc(PT('ask'))}</a></div>`;
+  $('pdc').scrollTop=sy;if(fk){const q=k=>$('pdc').querySelector(`[data-f="${k}"]:not(:disabled)`);(q(fk)||q('i')||q('+')||q('x')).focus({preventScroll:true})}}
+// ҳар бир товарнинг ўз ҳаволаси бор: #t-<id>; телефонда «орқага» тугмаси ойнани ёпади
+function route(){const m=location.hash.match(/^#t-(\d+)$/),x=m&&byId[m[1]],was=pid!==null;
+  if(x){pid=x.id;$('pd').classList.add('open');document.body.style.overflow='hidden';pdraw();if(!was){$('pdc').scrollTop=0;$('pdc').querySelector('.pdx').focus({preventScroll:true})}}
+  else if(was){const i=String(pid);pid=null;mine=false;$('pd').classList.remove('open');$('pdc').innerHTML='';document.body.style.overflow='';const e=[...document.querySelectorAll('#grid [data-o]')].find(b=>b.dataset.o===i);(e||pback)?.focus?.({preventScroll:true})}}
+const popen=i=>{pback=document.activeElement;mine=true;location.hash='t-'+i;route()};
+const pclose=()=>{if(mine)history.back();else{try{history.replaceState(null,'',location.pathname+location.search)}catch(_){location.hash='katalog'}route()}};
+addEventListener('hashchange',route);
+$('grid').addEventListener('click',e=>{const b=e.target.closest('[data-o]');if(b)popen(b.dataset.o)});
+$('pd').addEventListener('click',e=>{if(e.target===$('pd'))return pclose();const k=e.target.closest('[data-f]')?.dataset.f,i=pid;if(k==='x')pclose();
+  else if(k==='+'||k==='-')setQ(i,(+st.cart[i]||0)+(k==='+'?1:-1));
+  else if(k==='z'){const b=e.target.closest('.pdi'),r=b.getBoundingClientRect(),fx=e.detail?(e.clientX-r.left)/r.width:.5,fy=e.detail?(e.clientY-r.top)/r.height:.5;if(b.classList.toggle('z')){b.scrollLeft=b.scrollWidth*fx-r.width/2;b.scrollTop=b.scrollHeight*fy-r.height/2}}});
+$('pd').addEventListener('change',e=>{if(e.target.id==='pdq'){setQ(pid,parseFloat(e.target.value.replace(/\s/g,'').replace(',','.')));pdraw()}});
+addEventListener('keydown',e=>{if(pid===null||$('dr').classList.contains('open'))return;if(e.key==='Escape')pclose();if(e.key==='Tab'){const f=[...$('pdc').querySelectorAll('button:not(:disabled),input,a')],a=f.indexOf(document.activeElement);if(e.shiftKey?a<=0:a===f.length-1){e.preventDefault();f[e.shiftKey?f.length-1:0].focus()}}});
+// Буюртмани базага юбориш. Манзил юборилмайди. База ишламаса ҳам Telegram'га юбориш тўхтамайди
+let lidKey='',lidId='';
+function sendLid(){if(!LID_URL)return;try{const items=Object.keys(st.cart).filter(i=>byId[i]).map(i=>{const x=byId[i];return {code:i,name:PN(x),qty:st.cart[i],unit:x.u,price:x.p}});
+  const o={name:st.name,phone:tel(st.phone),total:Math.round(items.reduce((s,i)=>s+i.price*i.qty,0)),delivery:st.dlv==='Y'?'delivery':'pickup',payment:{P:'card',N:'cash',A:'mixed'}[st.pay],lang:L,items},k=JSON.stringify(o);
+  if(k!==lidKey){lidKey=k;lidId=Date.now().toString(36)+'-'+Math.random().toString(36).slice(2,10)}
+  fetch(LID_URL,{method:'POST',mode:'no-cors',keepalive:true,headers:{'Content-Type':'text/plain;charset=utf-8'},body:JSON.stringify({id:lidId,date:new Date().toISOString(),...o})}).catch(()=>{})}catch(_){}}
+const openD=o=>{if(o)back=document.activeElement;document.body.style.overflow=o?'hidden':'';$('dr').classList.toggle('open',o);$('dr').setAttribute('aria-hidden',!o);if(o)$('close').focus();else if(back)back.focus()};
+
+$('lng').addEventListener('click',e=>{const b=e.target.closest('button[data-l]');if(!b||b.dataset.l===L)return;L=b.dataset.l;try{localStorage.setItem('ne_lang',L)}catch(_){};applyLang()});
+$('q').addEventListener('input',e=>{st.q=e.target.value;st.lim=60;list()});
+$('sort').addEventListener('change',e=>{st.sort=e.target.value;list()});
+$('chips').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;st.cat=b.dataset.k;st.lim=60;chips();list()});
+$('cats').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;st.cat=b.dataset.k;st.lim=60;chips();list();$('katalog').scrollIntoView()});
+const gs=d=>{const g=$('gal');g.scrollBy({left:d*g.querySelector('figure').offsetWidth,behavior:'smooth'})};$('gp').addEventListener('click',()=>gs(-1));$('gn').addEventListener('click',()=>gs(1));
+$('more').addEventListener('click',()=>{st.lim+=60;list()});
+let toT=0;const toast=m=>{const t=$('toast');t.textContent=m;t.hidden=false;clearTimeout(toT);toT=setTimeout(()=>{t.hidden=true},3500)};
+const num=s=>parseFloat(String(s).replace(/\s/g,'').replace(',','.'));
+const setQ=(i,v)=>{const x=byId[i];if(!x)return;v=x.u==='dona'?Math.round(v):Math.round(v*100)/100;if(!(v>0))delete st.cart[i];else{if(v>x.q){v=x.q;toast(T('maxq').replace('{q}',fmt(x.q)).replace('{u}',U(x.u)))}st.cart[i]=v}upd(i);cart()};
+$('grid').addEventListener('click',e=>{const q=e.target.closest('button[data-q]');if(q){const i=q.dataset.id;setQ(i,(+st.cart[i]||0)+(+q.dataset.q));return}const b=e.target.closest('.add');if(!b)return;setQ(b.dataset.id,1)});
+$('grid').addEventListener('change',e=>{const i=e.target.dataset.id;if(!i||e.target.tagName!=='INPUT')return;setQ(i,num(e.target.value))});
+$('openCart').addEventListener('click',()=>openD(true));
+$('close').addEventListener('click',()=>openD(false));
+$('shade').addEventListener('click',()=>openD(false));
+addEventListener('keydown',e=>{if(e.key==='Escape')openD(false)});
+$('ls').addEventListener('click',e=>{const d=e.target.closest('button[data-del]');if(d){const i=d.dataset.del;delete st.cart[i];upd(i);cart();return}const b=e.target.closest('button[data-d]');if(!b)return;const i=b.dataset.id;setQ(i,(+st.cart[i]||0)+(+b.dataset.d))});
+$('ls').addEventListener('change',e=>{const i=e.target.dataset.id;if(!i)return;setQ(i,num(e.target.value))});
+const OLD={'Yetkazib berish':'Y',"O'zim olib ketaman":'O','Plastik karta':'P','Naqd':'N','Aralash (naqd + plastik)':'A'};
+const pick=(g,v)=>{const r=document.querySelector(`#${g} input[value="${v}"]`);if(r)r.checked=true};
+$('pay').addEventListener('change',e=>{st.pay=e.target.value;try{localStorage.setItem('ne_pay',st.pay)}catch(_){};say('');cart()});
+$('dlv').addEventListener('change',e=>{st.dlv=e.target.value;$('adrBox').hidden=st.dlv!=='Y';try{localStorage.setItem('ne_dlv',st.dlv)}catch(_){};say('');cart()});
+for(const [i,k] of [['cname','name'],['cphone','phone']]){const s=()=>{st[k]=$(i).value.replace(/\s+/g,' ').trim()};try{$(i).value=localStorage.getItem('ne_'+k)||''}catch(_){}s();$(i).addEventListener('input',()=>{s();try{localStorage.setItem('ne_'+k,$(i).value)}catch(_){}say('');cart()})}
+$('cphone').addEventListener('input',()=>$('cphone').classList.remove('bad'));
+$('cphone').addEventListener('change',()=>{const t=tel(st.phone);$('cphone').classList.toggle('bad',!!st.phone&&!t);if(st.phone&&!t){$('ok').textContent=T('ephone');$('ok').classList.add('er')}if(t){$('cphone').value=st.phone=t;try{localStorage.setItem('ne_phone',t)}catch(_){}cart()}});
+$('adr').addEventListener('input',e=>{st.adr=e.target.value.trim();try{localStorage.setItem('ne_adr',e.target.value)}catch(_){};cart()});
+try{let pv=localStorage.getItem('ne_pay');pv=OLD[pv]||pv;if(['P','N','A'].includes(pv)){st.pay=pv;pick('pay',pv)}
+ let dv=localStorage.getItem('ne_dlv');dv=OLD[dv]||dv;const av=localStorage.getItem('ne_adr');if(av){$('adr').value=av;st.adr=av.trim()}
+ if(['Y','O'].includes(dv)){st.dlv=dv;pick('dlv',dv);$('adrBox').hidden=dv!=='Y'}}catch(_){}
+$('tg').addEventListener('click',e=>{const m=miss();if(m){e.preventDefault();say(T(m),1);const g={ename:'cust',ephone:'cust',edlv:'dlv',eadr:'adrBox',epay:'pay'}[m];if(g)$(g).scrollIntoView({block:'center'});const fi={ename:'cname',ephone:'cphone',eadr:'adr'}[m];if(fi)$(fi).focus({preventScroll:true});return}sendLid();const tx=text();$('tg').href='https://t.me/+998330032726?text='+encodeURIComponent(tx);try{navigator.clipboard.writeText(tx).then(()=>say(T('copied')),()=>{})}catch(_){}});
+let clrT=0;const clr=b=>{if(!Object.keys(st.cart).length){say(T('cbare'),1);return}
+ if(b.dataset.c!=='1'){b.dataset.c='1';b.textContent=b.dataset.cf;clearTimeout(clrT);clrT=setTimeout(()=>{b.dataset.c='';b.textContent=T(b.dataset.t)},4000);return}
+ clearTimeout(clrT);b.dataset.c='';b.textContent=T(b.dataset.t);st.cart={};cart();list();say(T('cleared'))};
+$('clear2').addEventListener('click',e=>clr(e.currentTarget));
+
+applyLang();
+window.claude?.hot?.snapshot?.(()=>({cart:st.cart,q:st.q,cat:st.cat,sort:st.sort}));
+fetch('catalog.json').then(r=>{if(!r.ok)throw r.status;return r.json()}).then(d=>{
+  items=d.map(x=>({...x,_s:nz(x.n+' '+CA[x.k]+' '+['uz','ru','en'].map(l=>D[l].c[x.k]+' '+(x.t?D[l].t[x.t]:'')).join(' '))}));
+  items.forEach(x=>byId[x.id]=x);
+  for(const k of Object.keys(st.cart)){const x=byId[k];if(!x)delete st.cart[k];else if(st.cart[k]>x.q)st.cart[k]=x.q}
+  $('fItems').textContent=fmt(items.length);setTimeout(route,0);
+  const boot=h=>{if(h&&h.cart){st.cart=h.cart;st.q=h.q||'';st.cat=h.cat||'';st.sort=h.sort||'f';$('q').value=st.q;$('sort').value=st.sort}chips();cats();list();cart()};
+  window.claude?.hot?.ready?window.claude.hot.ready(boot):boot(window.claude?.hot?.data);
+}).catch(()=>{$('cnt').textContent=T('fail')});
+}
+</script>
+</body>
+</html>
